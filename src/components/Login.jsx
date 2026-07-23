@@ -1,17 +1,16 @@
 function Login() {
   return (
-    <div>
+    <form>
       <h2>Login</h2>
 
       <input type="email" placeholder="Email" />
-      <br />
-      <br />
+      <br></br>
 
       <input type="password" placeholder="Password" />
-      <br />
-      <br />
+      <br></br>
+  
       <button>Log In</button>
-    </div>
+    </form>
   );
 }
 
