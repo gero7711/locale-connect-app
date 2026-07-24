@@ -5,7 +5,7 @@ function LoginPage() {
   return (
     <div className="login-page">
       <h1>LocaleConnect</h1>
-      <p>Connecting people based on their needs.</p>
+      <p>Connecting people based on their needs</p>
 
       <Login />
     </div>
