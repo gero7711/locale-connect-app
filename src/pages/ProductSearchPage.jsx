@@ -1,6 +1,12 @@
+import SearchBar from "../components/SearchBar";
+
+
 function ProductSearchPage(){
     return(
-<h1> Product search</h1>
+<div>
+    <h1>Product Search</h1>
+    <SearchBar placeholder="Search for .."/>
+</div>
     );
 }
 
