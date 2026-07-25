@@ -3,7 +3,6 @@ return(
 
 <div>
     <input type="text" placeholder={props.placeholder}/>
-    <button>Search</button>
 </div>
 )
 }
