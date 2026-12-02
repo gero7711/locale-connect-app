@@ -1,12 +1,24 @@
 
+import "./ProviderCard.css";
+
 function ProviderCard(props) {
     return (
-        <div>
-            <h3>{props.name}</h3>
-            <p>Service: {props.service}</p>
-            <p>Distance: {props.distance}</p>
+        <div className="provider-card">
+
+            <div className="provider-info">
+                <h3>{props.name}</h3>
+                <p>{props.service}</p>
+                <p>{props.distance} away</p>
+            </div>
+
+            <button className="view-button"
+            onClick={() => alert("Viewing provider profile!")}>
+              View Profile
+            </button>
+
         </div>
     );
 }
 
 export default ProviderCard;
+
