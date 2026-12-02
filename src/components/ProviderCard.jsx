@@ -1,7 +1,11 @@
 
 import "./ProviderCard.css";
+import { useNavigate } from "react-router-dom";
 
 function ProviderCard(props) {
+
+    const navigate = useNavigate();
+
     return (
         <div className="provider-card">
 
@@ -12,7 +16,7 @@ function ProviderCard(props) {
             </div>
 
             <button className="view-button"
-            onClick={() => alert("Viewing provider profile!")}>
+            onClick={() => navigate("/provider-profile")}>
               View Profile
             </button>
 

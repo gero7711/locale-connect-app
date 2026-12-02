@@ -1,4 +1,4 @@
-import {BrowserRouter, Routes, Route, Router } from "react-router-dom";
+import {BrowserRouter, Routes, Route } from "react-router-dom";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import WelcomePage from "./pages/WelcomePage";
@@ -6,6 +6,8 @@ import SearchTypePage from "./pages/SearchTypePage";
 import ServiceSearchPage from "./pages/ServiceSearchPage";
 import ProductSearchPage from "./pages/ProductSearchPage";
 import DashboardPage from "./pages/DashboardPage";
+import ProviderProfilePage from "./pages/ProviderProfilePage";
+
 
 function App() {
   return (
@@ -18,6 +20,7 @@ function App() {
     <Route path="/search" element={<SearchTypePage/>}/>
     <Route path="/service" element={<ServiceSearchPage/>}/>
     <Route path="/product" element={<ProductSearchPage/>}/>
+    <Route path="/provider-profile" element={<ProviderProfilePage />} />
     </Routes>
     </BrowserRouter>
   
